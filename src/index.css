@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root {
+  --tata-blue: #005EB8;      /* The iconic bright blue */
+  --tata-navy: #0B1221;      /* Deep corporate navy */
+  --tata-grey: #F3F4F6;      /* Light grey for contrast */
+}
+
+/* Global Reset */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+  background-color: var(--tata-navy);
+  font-family: 'Segoe UI', "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  color: #f8fafc;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0B1221;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e3a8a;
+  border-radius: 4px;
+}
+
+/* Utilities */
+.text-tata-blue { color: var(--tata-blue); }
+.bg-tata-blue { background-color: var(--tata-blue); }
